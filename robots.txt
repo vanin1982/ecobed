@@ -1,0 +1,46 @@
+
+User-agent: *
+Allow: /
+
+# Блокировка административных разделов WordPress
+Disallow: /wp-admin/
+Disallow: /wp-login.php
+Disallow: /wp-includes/
+
+# Блокировка служебных файлов WordPress
+Disallow: /*.xml$
+Disallow: /*.log$
+Disallow: /*.bak$
+Disallow: /*.tmp$
+Disallow: /readme.html
+Disallow: /license.txt
+Disallow: /wp-config.php
+
+# Блокировка страниц поиска и фильтров (Важно для SEO!)
+Disallow: /?s=*
+Disallow: /*?s=*
+Disallow: /*?filter=*
+Disallow: /*?sort=*
+Disallow: /*?orderby=*
+Disallow: /*?filter_*=*
+
+# Блокировка WooCommerce служебных страниц
+Disallow: /checkout/
+Disallow: /cart/
+Disallow: /my-account/
+Disallow: /order-received/
+
+# Блокировка личных кабинетов и дублей
+Disallow: /user/
+Disallow: /personal/
+Disallow: /order/
+
+# Разрешаем доступ к CSS и JS для правильной индексации (Google требует их видеть)
+Allow: /wp-includes/js/
+Allow: /wp-includes/css/
+Allow: /wp-content/plugins/*/assets/
+
+# Карта сайта
+Sitemap: https://ecobed.ru/sitemap.xml
+Sitemap: https://ecobed.ru/sitemap_index.xml
+```
